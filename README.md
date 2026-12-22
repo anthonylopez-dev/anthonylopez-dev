@@ -43,7 +43,7 @@ Analizo datos y los explico para que se entiendan. Trabajo con datos públicos d
 ## Lo que uso cada semana
 
 <table>
-  <tr><td><b>Análisis y estadística</b></td><td><img alt="Python" src="assets/chips/python.svg" height="38"> <img alt="SQL" src="assets/chips/postgresql.svg" height="38"> <img alt="pandas" src="assets/chips/pandas.svg" height="38"></td></tr>
+  <tr><td><b>Análisis y estadística</b></td><td><img alt="Python" src="assets/chips/python.svg" height="38"> <img alt="SQL" src="assets/chips/postgresql.svg" height="38"> <img alt="pandas" src="assets/chips/pandas.svg" height="38"> <img alt="Excel" src="assets/chips/excel.svg" height="38"></td></tr>
   <tr><td><b>Machine learning e IA</b></td><td><img alt="scikit-learn" src="assets/chips/scikitlearn.svg" height="38"> <img alt="Transformers" src="assets/chips/huggingface.svg" height="38"></td></tr>
   <tr><td><b>Visualización y BI</b></td><td><img alt="Power BI" src="assets/chips/powerbi.svg" height="38"> <img alt="Looker Studio" src="assets/chips/looker.svg" height="38"> <img alt="Streamlit" src="assets/chips/streamlit.svg" height="38"> <img alt="Plotly" src="assets/chips/plotly.svg" height="38"></td></tr>
   <tr><td><b>Ingeniería de datos</b></td><td><img alt="dbt" src="assets/chips/dbt.svg" height="38"> <img alt="DuckDB" src="assets/chips/duckdb.svg" height="38"> <img alt="Docker" src="assets/chips/docker.svg" height="38"> <img alt="FastAPI" src="assets/chips/fastapi.svg" height="38"> <img alt="Git" src="assets/chips/git.svg" height="38"></td></tr>

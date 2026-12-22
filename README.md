@@ -18,42 +18,27 @@ Analizo datos y los explico para que se entiendan. Trabajo con datos públicos d
 
 ## Proyectos
 
-<table>
-  <tr>
-    <td width="46%"><a href="https://anthonylpz.com/proyectos/coopradar/"><img alt="Gráfico anotado de la morosidad de las cooperativas del Ecuador entre 2015 y 2026, calculada por CoopRadar" src="assets/proyectos/coopradar.png" width="100%"></a></td>
-    <td>
-      <h3><a href="https://github.com/anthonylopez-dev/coopradar">CoopRadar</a></h3>
-      <p>Indicadores financieros y de riesgo de las cooperativas de ahorro y crédito del Ecuador, calculados desde los datos públicos de la SEPS. Más de 32 millones de saldos contables desde 2015, 217 de 224 cifras oficiales validadas a ±0,10 puntos y actualización automática cada mes.</p>
-      <p><sub>Python · DuckDB · dbt · Power BI · Quarto</sub></p>
-      <p><a href="https://anthonylpz.com/proyectos/coopradar/"><b>Caso de estudio</b></a> · <a href="https://anthonylopez-dev.github.io/coopradar/">Informe técnico</a> · <a href="https://github.com/anthonylopez-dev/coopradar">Repositorio</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="46%"><a href="https://techpulse-intelligence.streamlit.app/"><img alt="Buscador semántico de TechPulse respondiendo a la consulta track my personal budget and expenses" src="assets/proyectos/techpulse.png" width="100%"></a></td>
-    <td>
-      <h3><a href="https://github.com/anthonylopez-dev/techpulse-product-intelligence">TechPulse</a></h3>
-      <p>El 55,5 % de los lanzamientos de 2024 en Product Hunt ya son de IA. Analicé 152.556 productos: 10 segmentos con NLP y clustering, pronósticos con Holt-Winters y STL, y un buscador semántico sobre 125.579 productos.</p>
-      <p><sub>Python · Sentence Transformers · FastAPI · Streamlit</sub></p>
-      <p><a href="https://techpulse-intelligence.streamlit.app/"><b>App</b></a> · <a href="https://techpulse-api-xxxr.onrender.com/docs">API</a> · <a href="https://github.com/anthonylopez-dev/techpulse-product-intelligence">Repositorio</a><br><sub>La app y la API usan alojamiento gratuito: pueden tardar cerca de un minuto en despertar.</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="46%"><a href="https://github.com/anthonylopez-dev/ecuador-empleo-pobreza-analysis"><img alt="Pobreza por ingresos en Ecuador entre 2007 y 2024" src="assets/proyectos/pobreza.png" width="100%"></a></td>
-    <td>
-      <h3><a href="https://github.com/anthonylopez-dev/ecuador-empleo-pobreza-analysis">Pobreza y empleo en Ecuador</a></h3>
-      <p>La pandemia borró en un año el 72 % de lo que la pobreza había bajado en una década. 17 años de datos del INEC y el Banco Mundial, y un modelo validado con LOOCV que estima la pobreza con 0,72 puntos de error.</p>
-      <p><sub>Python · scikit-learn · Power BI</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="46%"><a href="https://github.com/anthonylopez-dev/diabetes-prediction-xgboost-shap"><img alt="Importancia de las variables según SHAP en el modelo de riesgo de diabetes" src="assets/proyectos/diabetes.png" width="100%"></a></td>
-    <td>
-      <h3><a href="https://github.com/anthonylopez-dev/diabetes-prediction-xgboost-shap">Riesgo de diabetes</a></h3>
-      <p>Predice el riesgo de diabetes con un ROC-AUC de 0,89 y explica cada caso: XGBoost frente a otros dos modelos, SMOTE para el desbalance y SHAP para explicar cada predicción.</p>
-      <p><sub>Python · XGBoost · SHAP · Streamlit</sub></p>
-    </td>
-  </tr>
-</table>
+<a href="https://anthonylpz.com/proyectos/coopradar/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proyectos/coopradar-oscuro.svg"><img alt="CoopRadar, proyecto destacado. Entre 2019 y 2025, la morosidad de las cooperativas de ahorro y crédito pasó de 4,2 % a 8,2 %. Pipeline que calcula la salud financiera y el riesgo de las cooperativas del Ecuador desde los datos públicos de la SEPS: más de 32 millones de saldos contables, 217 de 224 cifras oficiales validadas y actualización automática cada mes. Python, DuckDB, dbt, Power BI y Quarto." src="assets/proyectos/coopradar-claro.svg" width="100%"></picture></a>
+
+<p>
+  <a href="https://anthonylpz.com/proyectos/coopradar/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boton-caso-oscuro.svg"><img alt="Caso de estudio" src="assets/boton-caso-claro.svg" height="46"></picture></a>
+  <a href="https://anthonylopez-dev.github.io/coopradar/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boton-informe-oscuro.svg"><img alt="Informe técnico" src="assets/boton-informe-claro.svg" height="46"></picture></a>
+  <a href="https://github.com/anthonylopez-dev/coopradar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boton-repo-oscuro.svg"><img alt="Repositorio de CoopRadar" src="assets/boton-repo-claro.svg" height="46"></picture></a>
+</p>
+
+<a href="https://techpulse-intelligence.streamlit.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proyectos/techpulse-oscuro.svg"><img alt="TechPulse. El 55,5 % de los lanzamientos de 2024 en Product Hunt ya son de IA. Analicé 152.556 productos lanzados entre 2014 y 2024: 10 segmentos con NLP y clustering, pronósticos con Holt-Winters y STL, y un buscador semántico sobre 125.579 productos. Python, Sentence Transformers, FastAPI y Streamlit." src="assets/proyectos/techpulse-claro.svg" width="100%"></picture></a>
+
+<p>
+  <a href="https://techpulse-intelligence.streamlit.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boton-app-oscuro.svg"><img alt="Abrir la app" src="assets/boton-app-claro.svg" height="46"></picture></a>
+  <a href="https://techpulse-api-xxxr.onrender.com/docs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boton-api-oscuro.svg"><img alt="API" src="assets/boton-api-claro.svg" height="46"></picture></a>
+  <a href="https://github.com/anthonylopez-dev/techpulse-product-intelligence"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boton-repo-oscuro.svg"><img alt="Repositorio de TechPulse" src="assets/boton-repo-claro.svg" height="46"></picture></a>
+  <br><sub>La app y la API usan alojamiento gratuito: si nadie las abrió hace poco, tardan cerca de un minuto en despertar.</sub>
+</p>
+
+<p>
+  <a href="https://github.com/anthonylopez-dev/ecuador-empleo-pobreza-analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proyectos/pobreza-oscuro.svg"><img alt="Pobreza y empleo en Ecuador. La pandemia borró en un año el 72 % de lo que la pobreza había bajado en una década. 17 años de datos del INEC y el Banco Mundial, y un modelo validado con LOOCV que estima la pobreza con 0,72 puntos de error." src="assets/proyectos/pobreza-claro.svg" width="49%"></picture></a>
+  <a href="https://github.com/anthonylopez-dev/diabetes-prediction-xgboost-shap"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proyectos/diabetes-oscuro.svg"><img alt="Riesgo de diabetes. Predice el riesgo de diabetes con un ROC-AUC de 0,89 y explica cada caso: XGBoost frente a otros dos modelos, SMOTE para el desbalance y SHAP para explicar cada predicción." src="assets/proyectos/diabetes-claro.svg" width="49%"></picture></a>
+</p>
 
 ## Lo que uso cada semana
 

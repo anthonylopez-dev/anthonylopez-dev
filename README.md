@@ -64,6 +64,11 @@ Analizo datos y los explico para que se entiendan. Trabajo con datos públicos d
   <tr><td><b>Ingeniería de datos</b></td><td><img alt="dbt" src="assets/chips/dbt.svg" height="38"> <img alt="DuckDB" src="assets/chips/duckdb.svg" height="38"> <img alt="Docker" src="assets/chips/docker.svg" height="38"> <img alt="FastAPI" src="assets/chips/fastapi.svg" height="38"> <img alt="Git" src="assets/chips/git.svg" height="38"></td></tr>
 </table>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anthonylopez-dev/anthonylopez-dev/output/serpiente-oscuro.svg">
+  <img alt="Serpiente que recorre mi calendario de contribuciones de GitHub" src="https://raw.githubusercontent.com/anthonylopez-dev/anthonylopez-dev/output/serpiente-claro.svg" width="100%">
+</picture>
+
 ## Contacto
 
 ¿Tienes datos con preguntas sin responder? Escríbeme a [anthonyxm15@gmail.com](mailto:anthonyxm15@gmail.com) o por [LinkedIn](https://www.linkedin.com/in/anthonylpz/).
